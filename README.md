@@ -34,17 +34,14 @@
 
 ## 🚀 Featured Projects
 
-### 🔢 Calculator Web App
-A simple and responsive calculator built with HTML, CSS, and JavaScript.
+### ⚡ Smart Electricity Bill Prediction & Energy Analysis
+A data science project focused on analyzing electricity consumption patterns, predicting electricity bills, and generating insights to support energy efficiency and smarter consumption.
+
+### ✈️ VoyageWise – Travel Recommendation System
+A personalized travel recommendation system that uses data processing and machine learning techniques, including TF-IDF and Truncated SVD, to recommend travel destinations based on user preferences.
 
 ### 📝 To-Do List Application
-Manage daily tasks with pending and completed task sections.
-
-### 🎖️ Tribute Page Website
-A clean and elegant tribute page showcasing web design fundamentals.
-
-### 🌐 Responsive Web Projects
-A collection of beginner-to-intermediate frontend development projects.
+A responsive task management web application built using HTML, CSS, and JavaScript. It allows users to manage daily tasks, organize pending and completed tasks, and track task timestamps.
 
 ## 📈 Current Goals
 
